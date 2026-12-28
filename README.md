@@ -34,6 +34,8 @@ MIT-licensed, **zero-dependency Python stdlib** servers (with multi-arch `ghcr.i
 | [**`R7lab/quant-signal-mcp`**](https://github.com/R7lab/quant-signal-mcp) | `io.github.R7lab/quant-signal-mcp` | `1.0.0` | stdio + HTTP + `ghcr.io/r7lab/quant-signal-mcp:1.0.0` | Equities & crypto multi-factor quant signals, walk-forward backtest & risk sizing |
 | [**`R7lab/openapi-security-mcp`**](https://github.com/R7lab/openapi-security-mcp) | `io.github.R7lab/openapi-security-mcp` | `1.0.0` | stdio + HTTP + `ghcr.io/r7lab/openapi-security-mcp:1.0.0` | OpenAPI OWASP API Top-10, security headers, SARIF & latency auditing |
 | [**`R7lab/ui-design-audit-mcp`**](https://github.com/R7lab/ui-design-audit-mcp) | `io.github.R7lab/ui-design-audit-mcp` | `1.0.0` | stdio + HTTP + `ghcr.io/r7lab/ui-design-audit-mcp:1.0.0` | Offline UI/UX design system, WCAG 2.1 contrast, token extractor & CRO auditing |
+| [**`R7lab/postgres-optimizer-mcp`**](https://github.com/R7lab/postgres-optimizer-mcp) | `io.github.R7lab/postgres-optimizer-mcp` | `1.0.0` | stdio + HTTP + `ghcr.io/r7lab/postgres-optimizer-mcp:1.0.0` | Offline PostgreSQL schema, `EXPLAIN` JSON, migration lock & concurrent index optimizer |
+| [**`R7lab/i18n-qa-mcp`**](https://github.com/R7lab/i18n-qa-mcp) | `io.github.R7lab/i18n-qa-mcp` | `1.0.0` | stdio + HTTP + `ghcr.io/r7lab/i18n-qa-mcp:1.0.0` | Offline i18n localization QA, ICU/placeholder validator, RTL check & pseudo-locale generator |
 
 ---
 
@@ -62,6 +64,7 @@ Offline-ready Python 3 CLI bundles you can run anywhere or attach directly insid
 | Pro Suite | Price | Capabilities |
 | :--- | :---: | :--- |
 | [**Website Security, PQC TLS and AI Search Pro Suite**](https://www.agensi.io/skills/website-security-pqc-tls-and-ai-search-pro-suite) | `$9` | Batch 100-domain PQC TLS + GEO/AEO + Chrome CRX3 audits -> Markdown/CSV/JSON |
+| [**AI Agent Skill & Prompt-Injection Security Auditor Pro**](https://www.agensi.io/skills/ai-agent-skill-prompt-injection-security-auditor-pro) | `$9` | Offline scanner for `SKILL.md`, MCP JSON, prompts & tool scripts (Unicode smuggling, prompt injection, exfil sinks) |
 | [**B2B Lead Export, Outreach and Market Intel Pro**](https://www.agensi.io/skills/b2b-lead-export-outreach-and-market-intel-pro) | `$9` | YC + HN hiring + Podcast host emails + arXiv + Korea Crypto + Prediction Markets -> CRM CSV |
 | [**Postgres SQL Schema, EXPLAIN Plan & Index Optimizer Pro**](https://www.agensi.io/skills/postgres-sql-schema-explain-plan-index-optimizer-pro) | `$9` | 100% offline Postgres `.sql` schema/migration & `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` index optimizer |
 | [**OpenAPI Spec, OWASP API Security & Latency Auditor Pro**](https://www.agensi.io/skills/openapi-spec-owasp-api-security-latency-auditor-pro) | `$9` | OpenAPI OWASP API Top-10 findings, schema diffs, SARIF & latency audit reports |
