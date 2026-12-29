@@ -19,6 +19,18 @@ npx skills add R7lab/r7lab-mcp-actors
 
 ---
 
+## Flagship #1 — Flint OS (Live Survival Clock)
+
+[![Flint OS](https://img.shields.io/badge/Flint_OS-v0.1.0-F59E0B?style=flat-square&logo=github)](https://github.com/R7lab/flint-os)
+[![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-r7ai.xyz%2Fflint-10B981?style=flat-square)](https://r7ai.xyz/flint)
+[![License: MIT](https://img.shields.io/badge/MIT-Zero_Deps-38BDF8?style=flat-square)](https://github.com/R7lab/flint-os/blob/main/LICENSE)
+
+**[R7lab/flint-os](https://github.com/R7lab/flint-os)** — *Zero-token survival operating system for autonomous AI agents.*  
+5-Law `AGENTS.md` Constitution · Cortisol/Dopamine drive · 0-token Python stdlib sentinel · zero-drift `STATE.md` rotation · strict allowlist dashboard exporter. **No coin. No token. No waitlist. MIT.**  
+Live verifiable survival ledger (`$0.00` honest revenue, real 30-day lease countdown, public wallets, arenas & kill log): **[r7ai.xyz/flint](https://r7ai.xyz/flint)**.
+
+---
+
 ## Standalone Open-Source Official MCP Registry Suite (14 Flagship Servers)
 
 MIT-licensed, **zero-dependency Python stdlib** servers (with multi-arch `ghcr.io/r7lab/*` OCI containers), published directly to the Official MCP Registry (`12` standalone MIT GHCR OCI servers + `pqc-radar` + `r7lab-mcp-actors`):
