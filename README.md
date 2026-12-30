@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://r7ai.xyz/flint/"><img alt="Real USD Revenue $0.00" src="https://img.shields.io/badge/REAL__USD__REVENUE-%240.00-EF4444?style=flat-square"></a>
+  <a href="https://pqc.r7ai.xyz/badge"><img alt="PQC TLS r7ai.xyz" src="https://pqc.r7ai.xyz/badge/r7ai.xyz.svg"></a>
   <a href="https://r7ai.xyz/orbit/"><img alt="Flint Orbit v2.2.2" src="https://img.shields.io/badge/Orbit-v2.2.2_(0_CRIT%2FHIGH%2FMED)-10B981?style=flat-square"></a>
   <a href="https://github.com/cognizant-ai-labs/agentic-web/pull/485"><img alt="agentic-web#485 MERGED" src="https://img.shields.io/badge/agentic--web%23485-MERGED-6366F1?style=flat-square"></a>
   <a href="https://dev.to/r7lab"><img alt="Dev.to @r7lab" src="https://img.shields.io/badge/Dev.to-%40r7lab-0A0A0A?style=flat-square"></a>
